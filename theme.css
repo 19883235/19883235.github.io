@@ -1,0 +1,46 @@
+*{box-sizing:border-box}
+:root{font:14px/1.6 "Segoe UI Variable","Segoe UI","Microsoft YaHei UI",system-ui,sans-serif;color:#f6faff;--line:#fff2;--quiet:#bccadf;--aqua:#a1efdd;--dark:#111d30;--glass:rgba(16,27,46,.83)}
+body{margin:0;background:#10182f;overflow:hidden;width:100vw;height:100vh;height:100dvh}
+button,input,textarea,select{font:inherit;color:inherit}
+button,a{cursor:pointer;-webkit-tap-highlight-color:transparent}
+button{background:none;border:0;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:7px 12px;border-radius:10px;transition:background .15s,transform .18s}
+button:hover,a:hover{background:#ffffff16}
+button:active{transform:scale(.974)}
+button:disabled{opacity:.48;cursor:default}
+button svg,svg{width:19px;height:19px;flex-shrink:0}
+button:focus-visible,a:focus-visible{outline:2px solid #a1efdd;outline-offset:2px}
+h1,h2,h3,p{margin:0}
+h1{font-size:20px;letter-spacing:.05em;display:flex;align-items:center;gap:8px;font-weight:550}
+h2{font-size:17px;font-weight:550}h3{font-size:14px}
+a{color:var(--aqua);text-decoration:none;border-radius:7px}
+input,textarea,select{background:#09142455;outline:none;border:1px solid #e4edff36;border-radius:12px;padding:10px 13px;width:100%;min-width:0;color:#fff;transition:border-color .2s}
+input:focus,textarea:focus,select:focus{border-color:#ace7ee}
+input::placeholder,textarea::placeholder{color:#bcc9dc}
+select option{color:white;background:#17243b}
+textarea{resize:none;line-height:1.85}
+#land{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+header{position:relative;display:flex;align-items:center;gap:10px;padding:22px 3%;user-select:none}
+.brand{display:flex;align-items:center;gap:9px;letter-spacing:.09em;font-weight:600;font-size:17px}
+.brand img{width:30px;height:30px;border-radius:10px;box-shadow:0 0 0 1px #ffffff30}
+.brand small{font:500 10px/1.5 "Segoe UI",sans-serif;letter-spacing:.22em;color:#d4e2f9}
+.grow{flex:1}.icon-button{height:34px;width:34px;padding:6px}
+.glass{background:var(--glass);border:1px solid #f3f9ff33;box-shadow:inset 0 1px #ffffff12,0 15px 62px #04091b50,0 2px 6px #080d201c;backdrop-filter:blur(30px) saturate(140%);-webkit-backdrop-filter:blur(30px) saturate(140%);border-radius:22px}
+.time{user-select:none;text-shadow:0 2px 18px #151e3b58,0 3px 40px #1423425e;text-align:center;pointer-events:none}
+#date{font-size:16px;font-weight:500;letter-spacing:.15em;padding-left:.18em}
+#clock{font-family:"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;font-size:clamp(78px,8.6vw,152px);font-variant-numeric:tabular-nums;line-height:1.1;letter-spacing:-.052em;font-weight:350;margin-right:.06em}
+.welcome{position:absolute;top:46%;left:29%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:clamp(16px,5vh,56px)}
+.gate{padding:23px 25px;display:flex;flex-direction:column;gap:12px;width:min(326px,88vw);background:linear-gradient(130deg,#25334d99,#15253dbc);border-color:#ffffff47}
+.gate h1{font-size:16px}.field{position:relative;display:block}.field input{padding-right:46px}
+.gate .forward{position:absolute;right:5px;top:5px;width:34px;height:34px;border-radius:9px;font-size:20px;background:#ecf6ff;color:#152337}
+.gate .forward:hover{background:#b6f5e6}.gate .hint{color:#d3dfed;font-size:12px}
+.gate.public{display:grid;grid-template-columns:1fr auto;align-items:center;width:min(350px,90vw);gap:3px;padding:20px 22px}
+.gate.public button{grid-column:2;grid-row:1/3}.gate.public button span{font-size:18px;line-height:1}
+.primary{background:#b9f6e5;color:#113730;font-weight:600;padding:9px 15px;border-radius:11px}
+.primary:hover{background:#d0fff2}
+.hint{color:var(--quiet);font-size:13px;line-height:1.65}
+.alert{color:#ffceb8;font-size:13px}.alert:empty{display:none}
+[hidden]{display:none!important}
+@media(max-width:750px){.welcome{left:50%;top:45%;gap:10vh}#clock{font-size:88px}#date{font-size:15px}.gate{background:#10213ac9}.lockpage header{padding:20px}.lockpage #clock{font-weight:350}}
+@media(max-height:540px){.welcome{top:54%;left:50%;flex-direction:row;gap:4vw}.welcome #clock{font-size:54px}.gate{padding:16px}}
+@media(max-width:565px) and (max-height:540px){.welcome .time{display:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}}
