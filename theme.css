@@ -34,7 +34,7 @@ header{position:relative;display:flex;align-items:center;gap:10px;padding:22px 3
 .gate .forward{position:absolute;right:5px;top:5px;width:34px;height:34px;border-radius:9px;font-size:20px;background:#ecf6ff;color:#152337}
 .gate .forward:hover{background:#b6f5e6}.gate .hint{color:#d3dfed;font-size:12px}
 .gate.public{display:grid;grid-template-columns:1fr auto;align-items:center;width:min(350px,90vw);gap:3px;padding:20px 22px}
-.gate.public button{grid-column:2;grid-row:1/3}.gate.public button span{font-size:18px;line-height:1}
+.gate.public .enter{grid-column:2;grid-row:1/3}.gate.public .enter span{font-size:18px;line-height:1}
 .primary{background:#b9f6e5;color:#113730;font-weight:600;padding:9px 15px;border-radius:11px}
 .primary:hover{background:#d0fff2}
 .hint{color:var(--quiet);font-size:13px;line-height:1.65}
@@ -44,3 +44,8 @@ header{position:relative;display:flex;align-items:center;gap:10px;padding:22px 3
 @media(max-height:540px){.welcome{top:54%;left:50%;flex-direction:row;gap:4vw}.welcome #clock{font-size:54px}.gate{padding:16px}}
 @media(max-width:565px) and (max-height:540px){.welcome .time{display:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}}
+
+.enter{display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
+.guest{justify-self:start;padding:3px 0}
+.guest:hover{color:#bcf6e2;text-decoration:underline;background:none}
+.gate.public a:focus-visible{outline:2px solid white;outline-offset:4px}
